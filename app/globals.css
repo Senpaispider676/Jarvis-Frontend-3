@@ -209,21 +209,21 @@
 }
 
 .text-fg1 {
-    color: rgb(255, 255, 255);
-  }
+  color: rgb(255, 255, 255);
+}
 
 .bg-muted {
-    background-color: #0070f3;
+  background-color: #0070f3;
 }
 
 .gap-0\.5 {
-    color: white;
+  color: white;
 }
 
 .flex-1 {
-    color: white;
+  color: white;
 }
-  
+
 @layer utils {
   .animate-text-shimmer {
     animation-delay: 0.5s;
@@ -263,6 +263,6 @@
 }
 
 .text-center {
-    text-align: center;
-    color: blue;
+  text-align: center;
+  color: blue;
 }
